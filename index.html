@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Chat Organizer for Muse</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; line-height: 1.6; color: #1c1c1e; background: #ffffff; margin: 0; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7em; line-height: 1.25; }
+  h2 { font-size: 1.2em; margin-top: 1.8em; }
+  em { color: #555; }
+  code { background: #f0f0f2; padding: 0.1em 0.35em; border-radius: 4px; font-size: 0.92em; }
+  li { margin: 0.4em 0; }
+</style>
+</head>
+<body>
+<main>
+<h1>Privacy Policy — Chat Organizer for Muse</h1>
+
+<p><em>Last updated: December 17, 2026</em></p>
+
+<p>Chat Organizer for Muse is an unofficial browser extension that helps you
+organize your chat list on muse.ai. It is not affiliated with or endorsed
+by Meta. This policy explains, in plain words, exactly what the extension
+does with your information. The short version: <strong>everything stays in your
+browser. Nothing is sent anywhere.</strong></p>
+
+<h2>What the extension reads</h2>
+
+<p>The extension runs only on <code>https://muse.ai/</code>. On that site it reads:</p>
+
+<ul>
+<li><strong>Your chat list</strong> — chat titles, their order, and list state (such as
+which chat is open and whether a chat shows an unread or waiting
+indicator). It reads this so it can group, label and re-present the
+list with your folders and settings applied.</li>
+<li><strong>Approval cards, only if you turn Auto Approve on</strong> — the text of an
+approval card shown in a chat (what action is being requested), so the
+feature can compare it against the rules you set. Auto Approve is off
+by default.</li>
+<li><strong>Message text, only when you tap “Read my morning”</strong> — if you tap that
+button, the extension looks for a chat titled “Daily Digest” and reads
+its recent messages aloud using your browser’s built-in speech voice.
+Nothing is read until you tap, and the text is not stored or sent
+anywhere.</li>
+</ul>
+
+<p>The extension does not read your chats on any other site, your browsing
+history, your files, or anything you type outside muse.ai.</p>
+
+<h2>What the extension stores, and where</h2>
+
+<p>Your folders, tags, colors, notes, settings, saved views, dashboard
+registrations, and — if you use it — your Auto Approve rules and decision
+log are stored in the extension’s own local storage in your browser
+(<code>chrome.storage.local</code>). That storage never leaves your device. You can
+export it to a file or erase it completely from the extension’s Manage
+panel at any time; uninstalling the extension deletes it.</p>
+
+<h2>What the extension sends</h2>
+
+<p><strong>Nothing.</strong> The extension makes no network requests of its own, has no
+server, no analytics, no advertising, no tracking, and no user accounts.
+It cannot see, and never receives, your Muse password or account
+credentials — you sign in to muse.ai in your browser as usual, and the
+extension simply works on the page you are already viewing.</p>
+
+<h2>Permissions, in plain words</h2>
+
+<ul>
+<li><strong>storage</strong> — where your organizer data lives (see above).</li>
+<li><strong>alarms</strong> — a once-a-minute timer that ages “waiting approval” alerts.</li>
+<li><strong>notifications</strong> — system notifications for waiting approvals and
+failures (on by default for those two event types; you can turn any
+of them off in the Manage panel).</li>
+<li><strong>offscreen</strong> — plays alert sounds when no Muse tab is open.</li>
+<li><strong>management</strong> — read-only list of installed extensions, checked once
+when you enable Auto Approve, to warn you if a separate standalone
+auto-approver is also installed (two clickers on one approval card
+would race). The extension never enables, disables or removes any
+extension.</li>
+<li><strong>Host access: <code>https://muse.ai/*</code> only</strong> — the one site the
+extension runs on.</li>
+</ul>
+
+<h2>Changes to this policy</h2>
+
+<p>If a future version changes any of the above, this policy will be updated
+and the version history kept with the extension’s source.</p>
+
+<h2>Contact</h2>
+
+<p>Questions about this policy or the extension: chatorganizerformuse@gmail.com</p>
+</main>
+</body>
+</html>
